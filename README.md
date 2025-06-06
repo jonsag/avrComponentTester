@@ -55,9 +55,9 @@ To use USBASP Programmer comment three lines
 
 ->
 
-    PROGRAMMER=avrispmkII
-    BitClock=1.0
-    PORT=usb
+    #PROGRAMMER=avrispmkII
+    #BitClock=1.0
+    #PORT=usb
 
 and instead uncomment these three lines  
 
